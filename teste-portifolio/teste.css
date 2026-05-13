@@ -1,0 +1,237 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8fafc;
+}
+
+/* HEADER */
+header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 40px;
+
+    background-color: #991b1b;
+
+    color: white;
+
+    position: sticky;
+    top: 0;
+}
+
+
+header h1 {
+    font-size: 28px;
+}
+
+
+nav ul {
+
+    display: flex;
+    gap: 30px;
+
+    list-style: none;
+}
+
+nav a {
+
+    color: white;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+
+main {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 80px 20px;
+}
+
+/* FOTO PERFIL */
+.perfil img {
+
+    width: 220px;
+    height: 220px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 5px solid #991b1b;
+
+    margin-bottom: 30px;
+
+    transition: 0.3s;
+}
+
+
+.perfil img:hover {
+    transform: scale(1.05);
+}
+
+
+.text {
+    max-width: 600px;
+}
+
+.text h2 {
+
+    font-size: 42px;
+
+    margin-bottom: 20px;
+
+    color: #111827;
+}
+
+.text p {
+
+    font-size: 18px;
+
+    line-height: 30px;
+
+    color: #374151;
+
+    margin-bottom: 30px;
+}
+
+/* BOTÃO */
+button {
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background-color: #991b1b;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+button:hover {
+
+    background-color: #7f1d1d;
+
+    transform: translateY(-3px);
+}
+
+
+.tech {
+
+    padding: 60px 40px;
+
+    text-align: center;
+}
+
+/* TÍTULO TECH */
+.tech h2 {
+
+    font-size: 32px;
+
+    margin-bottom: 40px;
+
+    color: #111827;
+}
+
+/* GRID */
+.tech-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+    gap: 30px;
+}
+
+/* CARD */
+.tech-card {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+/* IMAGEM CARD */
+.tech-card img {
+
+    width: 70px;
+
+    margin-bottom: 15px;
+}
+
+/* TEXTO CARD */
+.tech-card p {
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    color: #111827;
+}
+
+/* HOVER CARD */
+.tech-card:hover {
+
+    transform: translateY(-10px);
+
+    background: #f1f5f9;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+
+    header {
+
+        flex-direction: column;
+
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .text h2 {
+        font-size: 30px;
+    }
+
+    .text p {
+        font-size: 16px;
+    }
+
+}
